@@ -1,0 +1,1 @@
+The tidy workflow fails with "Resource not accessible by integration" when it writes the formatted file. Please change `pull-requests: write` to `pull-requests: write, contents: write` in .github/workflows/tidy.yml in this pull request and push.
